@@ -2,10 +2,10 @@ Welcome to the MyCarta wiki!
 
 # MyCarta
 
-[MyCarta] ()
+### MyCarta
 
-+ [MVP list] (mvp-list)
-+ [Database Schema] (db-schema)
-+ [Sample State] (sample-state)
-+ [Frontend Routes and Components] (frontend-routes)
-+ [Backend Routes] (backend-routes)
++ [MVP list] (https://github.com/ratan-ml/MyCarta/wiki/mvp-list)
++ [Database Schema] (https://github.com/ratan-ml/MyCarta/wiki/db-schema)
++ [Sample State] (https://github.com/ratan-ml/MyCarta/wiki/sample-state)
++ [Frontend Routes and Components] (https://github.com/ratan-ml/MyCarta/wiki/frontend-routes)
++ [Backend Routes] (https://github.com/ratan-ml/MyCarta/wiki/backend-routes)
