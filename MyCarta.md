@@ -8,5 +8,5 @@ Welcome to the MyCarta wiki!
 + [Schema] (schema)
 + [Routes] (routes)
 + [Sample State] (sample-state)
-+ [Component Hierarchy] (component-hierarachy)
++ [Component Hierarchy] (component-hierarchy)
 + [Wireframes] (wireframes)
