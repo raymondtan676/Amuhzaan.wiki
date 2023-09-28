@@ -2,11 +2,11 @@ Welcome to the MyCarta wiki!
 
 # MyCarta
 
-[MyCarta Heroku]()
+[MyCarta]
 
-+ [MVP list] (mvp-list)
-+ [Schema] (schema)
-+ [Routes] (routes)
-+ [Sample State] (sample-state)
-+ [Component Hierarchy] (component-hierarchy)
-+ [Wireframes] (wireframes)
++ [MVP list] 
++ [Schema] 
++ [Routes] 
++ [Sample State]
++ [Component Hierarchy] 
++ [Wireframes]
