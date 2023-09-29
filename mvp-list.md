@@ -19,7 +19,7 @@ MyCarta, an Amazon cone, is a platform where users can easily discover, browse, 
 + Users can read and write product reviews.
 + Users can rate products and provide feedback.
 
-Feature 4: Search (October 15 - October 16, 2 days)
+### Feature 4: Search (October 15 - October 16, 2 days)
 + Users can search for products by name, category, or keywords.
 + Search results should display relevant product listings.
 
