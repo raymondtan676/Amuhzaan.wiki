@@ -2,6 +2,10 @@
 
 MyCarta, an Amazon cone, is a platform where users can easily discover, browse, and purchase a wide range of products.
 
+### Hosting
+
+### New account creation, login and guest/demo login
+
 ### Feature 1: Product Listings (October 6 - October 8, 3 days)
 + Users can view a list of product listings.
 + Each listing should display product details such as name, image, price, and seller information.
@@ -26,3 +30,5 @@ Feature 4: Search (October 15 - October 16, 2 days)
 ### Bonus Feature 2: User Lists (October 19, 1 day)
 + Users can create and manage wishlists or saved lists of products.
 + Users can add and remove products from their lists.
+
+### Production README
