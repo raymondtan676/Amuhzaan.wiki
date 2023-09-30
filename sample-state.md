@@ -1,5 +1,15 @@
-{
+```{
   "entities": {
+    "users": {
+      "11": {
+        "id": 11,
+        "username": "evil_mike"   
+      },
+      "25": {
+        "id": 25,
+        "username": "good_cookie"
+      }
+    },
     "products": {
       "1": {
         "id": 1,
@@ -14,16 +24,6 @@
         "description": "Plain old lighting in a bottle",
         "price": 1.99,
         "sellerId": 25
-      }
-    },
-    "users": {
-      "11": {
-        "id": 11,
-        "username": "evil_mike"   
-      },
-      "25": {
-        "id": 25,
-        "username": "MAPPA_fan01"
       }
     },
     "reviews": {
@@ -42,6 +42,18 @@
         "productId": 2
       }
     }
+    "carts": {
+      "1": {
+        "id": 1,
+        "userId": 25,
+        "productId": 1
+      },
+      "2": {
+        "id": 2,
+        "userId": 11,
+        "productId": 2
+      }
+    }
   },
   "ui": {
     "loading": false,
@@ -55,4 +67,4 @@
   "session": {
     "currentUserId": 25
   }
-}
+}```
