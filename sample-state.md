@@ -15,13 +15,15 @@
         "id": 1,
         "name": "Cypberpunk 2077 Jacket",
         "description": "Awesome yellow jacket from the anime adaptation of Cyberpunk 2077",
-        "price": 75.99
+        "price": 75.99,
+        "reviews": [2, 5, 8]
       },
       "2": {
         "id": 2,
         "name": "Lighting in a Bottle",
         "description": "Plain old lighting in a bottle",
-        "price": 1.99
+        "price": 1.99,
+        "reviews": [4, 10, 11]
       }
     },
     "reviews": {
