@@ -20,7 +20,10 @@
 
 `carts`
 + `GET /api/users/:user_id/carts` - One cart
-+ `POST /api/users/:user_id/carts/products/:product_id` - Add product to cart
-+ `PATCH /api/users/:user_id/carts/products/:product_id` - Update product from cart
-+ `DELETE/api/users/:user_id/carts/products/:product_id` - Delete product from cart
++ `GET /api/users/:user_id/carts/:carts_id` - Create cart
+
+`cart_items`
++ `POST /api/carts/:carts_id/products/:product_id` - Add product to cart
++ `PATCH /api/carts/:carts_id/products/:product_id` - Update product from cart
++ `DELETE/api/carts/:carts_id/products/:product_id` - Delete product from cart
 
