@@ -4,7 +4,6 @@
   * Homepage
   * NavigationBar
 * `/users`
-  * UserForms
   * LoginForm
   * SignUpForm
 * `/products`
