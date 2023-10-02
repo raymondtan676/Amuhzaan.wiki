@@ -37,16 +37,16 @@
       }
     }
   },
-  "ui": {
-    "loading": false,
-    "modal": false
+  ui: {
+    loading: false,
+    modal: false
   },
-  "errors": {
-    "login": ["Incorrect username/password combination"],
-    "reviewForm": ["Review content cannot be blank", "Rating must be between 1 and 5"]
+  errors: {
+    login: ["Incorrect username/password combination"],
+    reviewForm: ["Review content cannot be blank", "Rating must be between 1 and 5"]
   },
-  "session": {
-    "currentUserId": 41
+  session: {
+    currentUserId: 41
   }
 }
 ```
