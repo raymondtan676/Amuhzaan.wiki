@@ -12,7 +12,7 @@
       1: {
         id: 1,
         category: "Clothing and Fashion"
-        name: "Cypberpunk 2077 Jacket",
+        title: "Cypberpunk 2077 Jacket",
         description: "Awesome yellow jacket from the anime adaptation of Cyberpunk 2077",
         price: 75.99,
         rating: 4.2,
