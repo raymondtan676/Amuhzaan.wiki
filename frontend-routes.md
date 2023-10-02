@@ -1,18 +1,18 @@
 # Frontend Routes
 
-* /
+* `/`
   * Homepage
   * NavigationBar
-* /users
+* `/users`
   * UserForms
   * LoginForm
   * SignUpForm
-* /carts/:id
-  * CartShow
-    * ProductsIndex
-* /products
+* `/products`
   * ProductsIndex
-* /products/:id
+* `/products/:id`
   * ProductsShow
     * ReviewsIndex
     * ReviewForm
+* `/carts/:id`
+  * CartShow
+    * ProductsIndex
