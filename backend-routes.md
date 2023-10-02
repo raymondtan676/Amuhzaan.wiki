@@ -9,21 +9,21 @@
 + `DELETE /api/session` - Sign out
 
 `products`
-+ `GET /api/products` - All products
-+ `GET /api/products/:product_id` - One product
++ `GET /api/products` - Returns a catalog of products
++ `GET /api/products/:product_id` - Retrieve information about a specific product
 
 `reviews`
-+ `GET /api/reviews` - All reviews
-+ `POST /api/reviews` - Create review
-+ `PATCH /api/reviews/:id` - Update review
-+ `DELETE /api/reviews/:id` - Delete review
++ `GET /api/reviews` - Returns a list of reviews on a product
++ `POST /api/reviews` - Creates a new review
++ `PATCH /api/reviews/:id` - Edits a review
++ `DELETE /api/reviews/:id` - Removes a review
 
 `carts`
-+ `GET /api/users/:user_id/carts` - One cart
-+ `GET /api/users/:user_id/carts/:carts_id` - Create cart
++ `GET /api/users/:user_id/carts` - Retrieve the user's shopping cart
++ `GET /api/users/:user_id/carts/:carts_id` - Create a new shopping cart for the user identified
 
 `cart_items`
-+ `POST /api/carts/:carts_id/products/:product_id` - Add product to cart
-+ `PATCH /api/carts/:carts_id/products/:product_id` - Update product from cart
-+ `DELETE/api/carts/:carts_id/products/:product_id` - Delete product from cart
++ `POST /api/carts/:carts_id/products/:product_id` - Add product(s) to user's cart
++ `PATCH /api/carts/:carts_id/products/:product_id` - Edits product from user's cart
++ `DELETE/api/carts/:carts_id/products/:product_id` - Removes product from user's cart
 
