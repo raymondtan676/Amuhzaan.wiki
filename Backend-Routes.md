@@ -27,3 +27,6 @@
 + `PATCH /api/carts/:carts_id/products/:product_id` - Edits product from user's cart
 + `DELETE/api/carts/:carts_id/products/:product_id` - Removes product from user's cart
 
+`categories`
++ `GET /api/categories` - Displays all available categories
++ `GET /api/categories/:id` - Returns a single category
