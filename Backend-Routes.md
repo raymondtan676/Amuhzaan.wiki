@@ -5,6 +5,7 @@
 + `POST /api/users` - Sign Up
 
 `session`
++ `GET /api/session` - Restores session
 + `POST /api/session` - Sign in
 + `DELETE /api/session` - Sign out
 
