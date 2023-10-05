@@ -1,6 +1,6 @@
 # Feature List
 
-MyCarta, an Amazon cone, is a platform where users can easily discover, browse, and purchase a wide range of products.
+Amuhzaan, an Amazon clone, is a platform where users can easily discover, browse, and purchase a wide range of products.
 
 ### Hosting
 
