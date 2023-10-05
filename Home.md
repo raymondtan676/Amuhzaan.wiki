@@ -4,8 +4,8 @@ Welcome to the Amuhzaan wiki!
 
 [Amuhzaan](https://www.google.com/)
 
-+ [MVP list](https://github.com/ratan-ml/Amuhzaan/wiki/mvp-list)
-+ [Database Schema](https://github.com/ratan-ml/Amuhzaan/wiki/db-schema)
-+ [Sample State](https://github.com/ratan-ml/Amuhzaan/wiki/sample-state)
-+ [Frontend Routes and Components](https://github.com/ratan-ml/Amuhzaan/wiki/frontend-routes)
-+ [Backend Routes](https://github.com/ratan-ml/Amuhzaan/wiki/backend-routes)
++ [Feature List](https://github.com/ratan-ml/Amuhzaan/wiki/Feature-List)
++ [Database Schema](https://github.com/ratan-ml/Amuhzaan/wiki/Schema)
++ [Sample State](https://github.com/ratan-ml/Amuhzaan/wiki/Sample-State)
++ [Frontend Routes and Components](https://github.com/ratan-ml/Amuhzaan/wiki/Frontend-Routes-and-Components)
++ [Backend Routes](https://github.com/ratan-ml/Amuhzaan/wiki/Backend-Routes)
