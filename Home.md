@@ -1,8 +1,8 @@
 Welcome to the MyCarta wiki!
 
-# MyCarta
+# Amuhzaan
 
-[MyCarta](https://www.google.com/)
+[Amuhzaan](https://www.google.com/)
 
 + [MVP list](https://github.com/ratan-ml/MyCarta/wiki/mvp-list)
 + [Database Schema](https://github.com/ratan-ml/MyCarta/wiki/db-schema)
