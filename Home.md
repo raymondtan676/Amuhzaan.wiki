@@ -1,5 +1,7 @@
 Welcome to the Amuhzaan wiki!
 
+Amuhzaan, an Amazon cone, is a platform where users can easily discover, browse, and purchase a wide range of products.
+
 # Amuhzaan
 
 [Amuhzaan](https://www.google.com/)
