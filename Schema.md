@@ -14,7 +14,6 @@
 + index on `session_token, unique: true`
 + `has_many products`
 + `has_many reviews`
-+ `has_one cart`
 
 ## `products`
 | column name   | data type | details                        |
@@ -25,10 +24,8 @@
 | `price`       | float     | not null                       |
 | `seller_id`   | bigint    | not null, indexed, foreign key |
 
-+ index on `seller_id`
-+ `belongs_to seller (references users)`
-+ `belongs_to cart`
 + `has_many reviews`
++ `has_many cart_items`
 
 ## `reviews`
 | column name  | data type | details                        |
@@ -40,17 +37,22 @@
 | `product_id` | bigint    | not null, indexed, foreign key |
 
 + composite index on `[product_id, user_id] (unique: true)`
++ `validates :rating, numericality: { in: 1..5 }`
 + `belongs_to user`
 + `belongs_to product`
 
-## `carts`
+## `cart_items`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id `        | bigint    | not null, primary key          |
+| `purchased ` | boolean   | not null, default: false       |
+| `quantity `  | integer   | not null                       |
 | `user_id`    | bigint    | not null, indexed, foreign key |
 | `product_id` | bigint    | not null, indexed, foreign key |
 | `quantity`   | integer   | not null                       |
 
 + composite index on `[user_id, product_id] (unique: true)`
-+ `has_many product`
++ `validates :purchased, inclusion: { in: [true, false] }`
++ `validates :quantity , numericality: { in: 1..9 }`
++ `belongs_to product`
 + `belongs_to user`
