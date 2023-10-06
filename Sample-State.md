@@ -12,7 +12,7 @@
     products: {
       1: {
         id: 1,
-        category: "Clothing and Fashion"
+        category: "Clothing and Fashion",
         title: "Cypberpunk 2077 Jacket",
         description: "Awesome yellow jacket from the anime adaptation of Cyberpunk 2077",
         price: 75.99,
@@ -23,24 +23,26 @@
     reviews: {
       1: {
         id: 1,
-        title: "It was money well spent!"
+        title: "It was money well spent!",
         content: "It's just like it was shown in the anime!",
         rating: 5,
         userId: 25,
         productId: 1
       }
     }
-    carts: {
+    cartItems: {
       1: {
         id: 1,
+        quantity: 2,
+        purchased: false,
         userId: 25,
-        productId: [1, 3, 7]
+        productId: 6
       }
     }
   },
   ui: {
-    loading: false,
-    modal: false
+    loading: true/false,
+    modal: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
