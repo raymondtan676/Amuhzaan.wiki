@@ -19,6 +19,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id `         | bigint    | not null, primary key          |
+| `category`    | category  | not null                       |
 | `name`        | string    | not null                       |
 | `description` | text      | not null                       |
 | `price`       | float     | not null                       |
