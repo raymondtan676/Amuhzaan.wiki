@@ -20,9 +20,8 @@
 |---------------|-----------|--------------------------------|
 | `id `         | bigint    | not null, primary key          |
 | `name`        | string    | not null                       |
-| `description` | text      |                                |
+| `description` | text      | not null                       |
 | `price`       | float     | not null                       |
-| `seller_id`   | bigint    | not null, indexed, foreign key |
 
 + `has_many reviews`
 + `has_many cart_items`
