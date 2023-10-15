@@ -1,10 +1,10 @@
 Welcome to the Amuhzaan wiki!
 
-Amuhzaan, an Amazon clone, is a platform where users can easily discover, browse, and purchase a wide range of products.
+Amuhzaan, an [Amazon](https://www.amazon.com/) clone, is a platform where users can easily discover, browse, and purchase a wide range of products.
 
 # Amuhzaan
 
-[Amuhzaan](https://www.google.com/)
+[Amuhzaan](https://amuhzaan.onrender.com/)
 
 + [Feature List](https://github.com/ratan-ml/Amuhzaan/wiki/Feature-List)
 + [Database Schema](https://github.com/ratan-ml/Amuhzaan/wiki/Schema)
